@@ -13,6 +13,11 @@ editor_options:
 ---
 
 ```{r}
+library(usethis) 
+use_git_config(user.name = "wotieno", user.email = "wycliffeawino246@gmail.com")
+```
+
+```{r}
 #| label: load-packages
 library(readr)
 library(dplyr)
